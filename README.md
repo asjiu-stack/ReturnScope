@@ -1,4 +1,9 @@
-# ReturnScope
+<p align="center">
+  <img src="./assets/portfolio-cover.svg" alt="ReturnScope 프로젝트 표지" width="100%" />
+</p>
+
+<p align="center"><strong>패션 상품 실측값과 기준 치수를 비교하는 React 셀렉트 숍.</strong></p>
+<p align="center">React · Vite · CSS</p>
 
 취향에 맞는 패션 상품을 둘러보고, 평소 잘 맞는 옷의 치수와 상품 사이즈를 비교하는 React 셀렉트 숍입니다. 쇼핑 경험과 핏 비교 기능을 하나의 화면에 담은 개인 프로젝트입니다.
 
